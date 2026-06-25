@@ -1,0 +1,15 @@
+ProductID,ProductName,Category,Price
+P101,HP Victus Laptop,Electronics,65000
+P102,Dell Inspiron Laptop,Electronics,55000
+P103,Wireless Mouse,Electronics,800
+P104,Gaming Keyboard,Electronics,1500
+P105,Laptop Bag,Accessories,1200
+P106,Bluetooth Speaker,Electronics,2500
+P107,Smart Watch,Wearables,3500
+P108,Running Shoes,Fashion,2200
+P109,Sports T-Shirt,Fashion,700
+P110,Python Programming Book,Books,600
+P111,Java Programming Book,Books,750
+P112,DBMS Book,Books,650
+P113,Football,Sports,900
+P114,Cricket Bat,Sports,1800
